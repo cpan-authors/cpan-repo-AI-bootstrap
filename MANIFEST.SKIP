@@ -1,0 +1,9 @@
+\.gitignore
+\.perltidyrc
+cpanfile
+\.git/
+^MANIFEST.bak
+^MYMETA
+/MYMETA
+^Makefile$
+\.github/
